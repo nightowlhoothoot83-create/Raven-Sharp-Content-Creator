@@ -34,6 +34,7 @@ from pydantic import BaseModel, Field
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 import server as legacy
+from book_slideshow import estimate_page_duration, narration_mux_args
 
 app = legacy.app
 v2 = APIRouter(prefix="/api/v2", tags=["production-v2"])
@@ -319,7 +320,7 @@ async def import_book_handoff(payload: ImportBookHandoffIn, user: dict = Depends
             "page": p.get("page"),
             "voiceover": p.get("text", ""),
             "image_url": p.get("image_url"),
-            "duration": 4,
+            "duration": estimate_page_duration(p.get("text")),
             "animation": "still_pan_zoom",
         }
         for p in bundle.get("pages", [])
@@ -545,7 +546,7 @@ async def _compose_job(job_id: str, payload: ComposeVideoIn, user_id: str):
             if payload.narration_url:
                 narration = tmp / "narration.mp3"
                 narration.write_bytes(await _download(payload.narration_url, 60 * 1024 * 1024))
-                cmd = [ffmpeg, "-y", "-i", str(silent), "-i", str(narration), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(final)]
+                cmd = narration_mux_args(ffmpeg, silent, narration, final)
                 await asyncio.to_thread(subprocess.run, cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=120)
             else:
                 final.write_bytes(silent.read_bytes())
