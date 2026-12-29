@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "status": "review_drafts_only",
+  "audience": "English-language shoppers comparing practical hobby courses",
+  "offers": [
+    {
+      "offer": {
+        "id": "tedsplans",
+        "network": "clickbank",
+        "name": "Ted\u2019s Woodworking",
+        "keyword": "woodworking plans for beginners",
+        "buyer_task": "woodworking plans for beginners",
+        "audience": "English-language shoppers comparing practical hobby courses",
+        "geography": "AU/US/GB eligibility unverified",
+        "research_date": "2026-12-29",
+        "evidence_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "refund_rate": null,
+        "payout_delay_days": null,
+        "commission_currency": null,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+        "demand": {
+          "classification": "network promotional mention; weak proxy",
+          "period": "2026 article; exact sales measurement period unavailable",
+          "keyword_volume": null,
+          "verified_sales": null
+        },
+        "free_alternatives": "Free instructional videos and public library books; compare specific alternatives before recommending",
+        "confidence": "low; screen only",
+        "support_burden": "Digital delivery by seller; product quality and refund burden unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    },
+    {
+      "offer": {
+        "id": "brain-training-dogs",
+        "network": "clickbank",
+        "name": "Brain Training for Dogs",
+        "keyword": "dog training course for beginners",
+        "buyer_task": "dog training course for beginners",
+        "audience": "English-language shoppers comparing practical hobby courses",
+        "geography": "AU/US/GB eligibility unverified",
+        "research_date": "2026-12-29",
+        "evidence_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "refund_rate": null,
+        "payout_delay_days": null,
+        "commission_currency": null,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+        "demand": {
+          "classification": "network promotional mention; weak proxy",
+          "period": "2026 article; exact sales measurement period unavailable",
+          "keyword_volume": null,
+          "verified_sales": null
+        },
+        "free_alternatives": "Free instructional videos and public library books; compare specific alternatives before recommending",
+        "confidence": "low; screen only",
+        "support_burden": "Digital delivery by seller; product quality and refund burden unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    },
+    {
+      "offer": {
+        "id": "sewing-pattern-secrets",
+        "network": "clickbank",
+        "name": "Sewing Pattern Secrets",
+        "keyword": "beginner sewing patterns",
+        "buyer_task": "beginner sewing patterns",
+        "audience": "English-language shoppers comparing practical hobby courses",
+        "geography": "AU/US/GB eligibility unverified",
+        "research_date": "2026-12-29",
+        "evidence_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "refund_rate": null,
+        "payout_delay_days": null,
+        "commission_currency": null,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+        "demand": {
+          "classification": "network promotional mention; weak proxy",
+          "period": "2026 article; exact sales measurement period unavailable",
+          "keyword_volume": null,
+          "verified_sales": null
+        },
+        "free_alternatives": "Free instructional videos and public library books; compare specific alternatives before recommending",
+        "confidence": "low; screen only",
+        "support_burden": "Digital delivery by seller; product quality and refund burden unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    }
+  ],
+  "drafts": [
+    {
+      "campaign_id": "8845f7fcbdb15c2fc6cfb3a040ccc74351f701f1ba3f2bc01b25d11166d32bab",
+      "offer_id": "tedsplans",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Ted\u2019s Woodworking",
+      "buyer_task": "woodworking plans for beginners",
+      "source_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "woodworking plans for beginners",
+        "Compare plan clarity, dimensions, tools and difficulty before buying a woodworking-plan bundle.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for English-language shoppers comparing practical hobby courses: Ted\u2019s Woodworking. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null
+    },
+    {
+      "campaign_id": "a99614fa0e0d14e32e0b3d2b4af45e392d8ad07dfc6cf6e2c4ef93fb50c33723",
+      "offer_id": "brain-training-dogs",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Brain Training for Dogs",
+      "buyer_task": "dog training course for beginners",
+      "source_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "dog training course for beginners",
+        "Compare lesson structure, trainer qualifications and humane methods before buying a dog-training course. No behaviour outcome is promised.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for English-language shoppers comparing practical hobby courses: Brain Training for Dogs. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null
+    },
+    {
+      "campaign_id": "9bf853385f2a0e4ddaa9cafec145eb9a9b6669368e02c35c681ae6a6f1b42215",
+      "offer_id": "sewing-pattern-secrets",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Unverified payout_delay_days",
+        "Commission currency missing",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Sewing Pattern Secrets",
+      "buyer_task": "beginner sewing patterns",
+      "source_url": "https://www.clickbank.com/blog/best-affiliate-marketing-niches/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "beginner sewing patterns",
+        "Check sizing, seam allowances, fabric requirements and instructions before choosing a sewing-pattern bundle.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for English-language shoppers comparing practical hobby courses: Sewing Pattern Secrets. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null
+    }
+  ],
+  "ranking_policy": "Eligibility first; grouped by currency, actual conversion evidence, shortest payout delay, then net commission. No predicted earnings."
+}

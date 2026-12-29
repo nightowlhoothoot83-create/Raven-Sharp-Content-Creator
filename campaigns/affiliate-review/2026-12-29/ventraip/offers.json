@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ventraip-au-first-website",
+    "network": "ventraip",
+    "name": "VentraIP Australian web hosting",
+    "keyword": "how to set up a business website Australia",
+    "buyer_task": "Choose and compare a first business domain, hosting and professional email without buying unnecessary add-ons",
+    "audience": "Australian new small-business owners",
+    "geography": "Australia",
+    "research_date": "2026-12-29",
+    "evidence_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+    "source_kind": "public_proxy",
+    "approved": false,
+    "affiliate_url": null,
+    "net_commission": null,
+    "gross_commission_offer_aud": 100,
+    "refund_rate": null,
+    "payout_delay_days": 60,
+    "commission_currency": "AUD",
+    "restrictions_reviewed": true,
+    "editorial_copy": "Starting an Australian business website? Start with the site address, then choose hosting that fits the site you actually need. Compare renewal price, backups, security, support and cancellation terms; decide if separate business email is needed. Check VentraIP alongside other options before you buy.",
+    "demand": {
+      "classification": "ABS business entries are market context only; no verified search volumes or affiliate conversions",
+      "period": "2025-26",
+      "business_entries": 460461,
+      "source": "https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/latest-release",
+      "keyword_volume": null,
+      "verified_sales": null
+    },
+    "free_alternatives": "A basic hosted website or free business social page may suit buyers not yet ready to purchase hosting. Compare total renewal cost, limitations and business email needs.",
+    "confidence": "Medium fit to existing Australian digital-business brand; low conversion confidence; approval and exact account link require current private verification",
+    "support_burden": "Provider is responsible for hosting delivery and support; no custom website service offered",
+    "other_terms_source": "https://ventraip.com.au/affiliate-program/",
+    "educational_sources": [
+      "https://business.gov.au/online-and-digital/business-website/set-up-a-business-website",
+      "https://business.gov.au/online-and-digital/business-website/register-a-domain-name",
+      "https://business.gov.au/online-and-digital/get-a-business-email-address"
+    ]
+  }
+]
