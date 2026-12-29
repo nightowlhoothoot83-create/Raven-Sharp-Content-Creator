@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ventraip-domain-checklist",
+    "network": "ventraip",
+    "name": "Registering your first business domain",
+    "keyword": "business domain name Australia",
+    "buyer_task": "business domain name Australia",
+    "audience": "Australian small-business owners setting up their first domain website and email",
+    "geography": "Australia",
+    "research_date": "2026-12-30",
+    "evidence_url": "https://ventraip.com.au/affiliate-program/",
+    "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+    "source_kind": "public_proxy",
+    "approved": false,
+    "affiliate_url": null,
+    "net_commission": null,
+    "commission_currency": "AUD",
+    "refund_rate": null,
+    "payout_delay_days": 60,
+    "restrictions_reviewed": false,
+    "editorial_copy": "Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+    "demand": {
+      "classification": "buyer-task hypothesis; no measured search demand",
+      "period": "public terms inspected 30 December Brisbane",
+      "keyword_volume": null,
+      "sales": null
+    },
+    "public_commission": {
+      "hosting": "A$100 eligible new annual hosting customer",
+      "domain": "20% eligible initial domain registration; premium domains excluded",
+      "email": "25% advertised eligible initial email hosting; confirm account terms"
+    },
+    "payout": {
+      "minimum_AUD": 10,
+      "hold_days": 60,
+      "method": "VentraIP Wallet; bank withdrawal process unverified"
+    },
+    "competitors": [
+      "Other Australian hosting/domain/email providers; no price comparison verified"
+    ],
+    "free_alternatives": [
+      "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+      "Existing free email account; not equivalent to domain email"
+    ],
+    "confidence": "medium for public program terms; low for demand and conversion",
+    "production_cost": "No paid inference or advertising",
+    "support_burden": "Provider handles service; audience support load unknown"
+  },
+  {
+    "id": "ventraip-hosting-checklist",
+    "network": "ventraip",
+    "name": "Before buying your first hosting plan",
+    "keyword": "small business web hosting Australia",
+    "buyer_task": "small business web hosting Australia",
+    "audience": "Australian small-business owners setting up their first domain website and email",
+    "geography": "Australia",
+    "research_date": "2026-12-30",
+    "evidence_url": "https://ventraip.com.au/affiliate-program/",
+    "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+    "source_kind": "public_proxy",
+    "approved": false,
+    "affiliate_url": null,
+    "net_commission": null,
+    "commission_currency": "AUD",
+    "refund_rate": null,
+    "payout_delay_days": 60,
+    "restrictions_reviewed": false,
+    "editorial_copy": "Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+    "demand": {
+      "classification": "buyer-task hypothesis; no measured search demand",
+      "period": "public terms inspected 30 December Brisbane",
+      "keyword_volume": null,
+      "sales": null
+    },
+    "public_commission": {
+      "hosting": "A$100 eligible new annual hosting customer",
+      "domain": "20% eligible initial domain registration; premium domains excluded",
+      "email": "25% advertised eligible initial email hosting; confirm account terms"
+    },
+    "payout": {
+      "minimum_AUD": 10,
+      "hold_days": 60,
+      "method": "VentraIP Wallet; bank withdrawal process unverified"
+    },
+    "competitors": [
+      "Other Australian hosting/domain/email providers; no price comparison verified"
+    ],
+    "free_alternatives": [
+      "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+      "Existing free email account; not equivalent to domain email"
+    ],
+    "confidence": "medium for public program terms; low for demand and conversion",
+    "production_cost": "No paid inference or advertising",
+    "support_burden": "Provider handles service; audience support load unknown"
+  },
+  {
+    "id": "ventraip-business-email",
+    "network": "ventraip",
+    "name": "Set up an email address using your domain",
+    "keyword": "business email with own domain Australia",
+    "buyer_task": "business email with own domain Australia",
+    "audience": "Australian small-business owners setting up their first domain website and email",
+    "geography": "Australia",
+    "research_date": "2026-12-30",
+    "evidence_url": "https://ventraip.com.au/affiliate-program/",
+    "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+    "source_kind": "public_proxy",
+    "approved": false,
+    "affiliate_url": null,
+    "net_commission": null,
+    "commission_currency": "AUD",
+    "refund_rate": null,
+    "payout_delay_days": 60,
+    "restrictions_reviewed": false,
+    "editorial_copy": "Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+    "demand": {
+      "classification": "buyer-task hypothesis; no measured search demand",
+      "period": "public terms inspected 30 December Brisbane",
+      "keyword_volume": null,
+      "sales": null
+    },
+    "public_commission": {
+      "hosting": "A$100 eligible new annual hosting customer",
+      "domain": "20% eligible initial domain registration; premium domains excluded",
+      "email": "25% advertised eligible initial email hosting; confirm account terms"
+    },
+    "payout": {
+      "minimum_AUD": 10,
+      "hold_days": 60,
+      "method": "VentraIP Wallet; bank withdrawal process unverified"
+    },
+    "competitors": [
+      "Other Australian hosting/domain/email providers; no price comparison verified"
+    ],
+    "free_alternatives": [
+      "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+      "Existing free email account; not equivalent to domain email"
+    ],
+    "confidence": "medium for public program terms; low for demand and conversion",
+    "production_cost": "No paid inference or advertising",
+    "support_burden": "Provider handles service; audience support load unknown"
+  }
+]
