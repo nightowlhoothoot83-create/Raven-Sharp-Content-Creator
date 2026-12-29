@@ -1,0 +1,23 @@
+# Evidence intake and review drafts
+
+`tools/affiliate_ops/pipeline.py` screens explicitly supplied offer evidence for approved links, audience, current dates, net commission/currency, refunds, payout delay and reviewed restrictions. It supports network labels including Digistore24 without inventing provider API schemas. No network research, publishing, spending or paid media generation occurs.
+
+Use `daily(input_path, audience, database, output)` from the module for a durable local-feed run. Every input record needs `source_kind` of `verified_account_data` or `public_proxy`; proxies can never establish approval. It persists SQLite runs with stable input/audience/day identity, cached completed results, three bounded failure attempts and a queryable failed queue (`runs.status='failed'`). Invalid feed/schema failures before job creation raise directly. This is an input pipeline, not automated research or a configured production schedule.
+
+Outputs contain disclosed relevant offer drafts, preserved exact affiliate URLs, renderer payloads for the existing social-image renderer and original walkthrough briefs. Media rights and real creator/product experience remain required; no testimonials or personal results are invented. Actual conversion evidence is distinguished from unknown evidence; money is grouped by currency rather than compared with invented FX. Missing approval/refund/payout evidence blocks drafts. All outputs require review. Null conversions and income mean unavailable.
+
+No approved Digistore24 offer feed/account was available for a live run. Tests use clearly synthetic fixture offers; they establish screening behaviour, not demand or conversion performance. Existing connected campaign rendering/publishing approval and durable publication receipts remain the next stage.
+
+## Active scheduled research task — 29 December 2026
+
+The owner-authorised ChatGPT task **Affiliate research and drafts** was created enabled/active, daily approximately 08:00 Australia/Brisbane, next occurrence 30 December 2026. It performs permitted research across Amazon, ClickBank, Digistore24, impact.com and Awin, chooses up to three evidence-led candidates and uses this deterministic local module for dated review batches. It also researches JoinBrands/Insense UGC briefs separately. It leaves the reporting task, repair worker and existing Railway creative runner unchanged. Creation confirms a schedule, not a successful future run. Scheduled ChatGPT usage limits still apply; no new paid API/subscription or hosted commercial runner was enabled.
+
+The Python stage remains feed-input-only; actual research is performed by the scheduled ChatGPT task using permitted connected/public sources. It must check dated prior outputs for missing runs, reconcile failures, and deliver sourced text drafts if the execution environment is unavailable. Independent external missed-run alert delivery remains unverified. SQLite must live on persistent storage; interrupted running records require reconciliation, not blind retries.
+
+Research drafts are now generated even when economic/account data are missing, explicitly marked research_draft_blocked with null affiliate links. Missing evidence blocks publishability rather than all independent preparation. Thus the earlier statement that missing evidence blocks drafts applies only to publishable review drafts. Source quality is never promoted from public proxy to account approval.
+
+First actual run: three public ClickBank hobby-product screening records, three blocked drafts, 12 original labelled PNG review cards and three silent H264 720x1280 videos, 12 seconds each, verified with ffprobe. Current sales metrics, keywords volumes, approval and network links are missing; these are screening candidates, not proven winners. Assets are in campaigns/affiliate-review/2026-12-29. Affiliate posts contain platform variants, disclosure, link-placement checks and video scripts. Existing publication adapters still need authenticated live verification; nothing is posted.
+
+JoinBrands prohibits AI-generated submissions. Those opportunities require real creator filming; automation can prepare research/briefs only. Payout conditions and conflicting Digistore24 marketing/help claims are recorded in docs/affiliate-research/2026-12-29.md and config/affiliate/platforms.json. No applications, contracts or purchases were made.
+
+Next connection batch: exact verified affiliate IDs/links and approved offers for existing Amazon/ClickBank, Digistore24 access if joined, and intended social accounts. Never request passwords or API keys in chat. No website is required. No income verified.
