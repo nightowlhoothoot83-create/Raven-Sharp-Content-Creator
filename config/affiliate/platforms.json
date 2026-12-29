@@ -4,12 +4,127 @@
   "selection_scope": "Any category with credible buying evidence and a suitable discovery channel; no existing-brand restriction",
   "publication_policy": "Owner approval required for each exact campaign and destination; no paid advertising",
   "platforms": [
-    {"id":"amazon","type":"affiliate","priority":1,"account":"owner_reports_existing","access":"unverified","source":"https://affiliate-program.amazon.com/help/operating/policies","ingestion":"Authorised account data or approved product API/feed only; no Amazon scraping","restrictions":["Verify marketplace and registered social channels","Use authorised media and current price data","Preserve exact affiliate link"]},
-    {"id":"clickbank","type":"affiliate","priority":1,"account":"owner_reports_existing","access":"unverified","source":"https://support.clickbank.com/en/articles/10535345-clickbank-accounting-policy","ingestion":"Authorised marketplace export/API where available","restrictions":["Gravity is not a profitability metric","Check refund rates, initial payment eligibility, vendor restrictions and net EPC"]},
-    {"id":"digistore24","type":"affiliate","priority":1,"account":"not_verified","access":"unverified","source":"https://help.digistore24.com/hc/en-us/articles/23953752587153-Marketplace-for-Affiliates","ingestion":"Permitted marketplace research and authorised export; API availability not assumed","payout_source":"https://help.digistore24.com/hc/en-us/articles/23548523136529-Payout-Set-dates-and-thresholds","restrictions":["Verify vendor partnership before promotional use","Account/reseller payout thresholds, reserves and fees apply","Official help conflicts with marketing page; use account payout terms, never promise immediate payment"]},
-    {"id":"impact","type":"affiliate_and_ugc","priority":2,"account":"not_verified","access":"unverified","source":"https://impact.com/partners/affiliate-partners/","ingestion":"Authorised advertiser/product feed after acceptance","restrictions":["Network acceptance does not imply advertiser approval","Check each contract and traffic source","UGC deal may require real filming and usage rights"]},
-    {"id":"awin","type":"affiliate","priority":2,"account":"not_verified","access":"unverified","source":"https://help.awin.com/developers/docs/product-feed-publisher-guide-intro","ingestion":"Authorised Create-a-Feed / Publisher API after approval","restrictions":["Individual advertiser approvals and channel rules","Feed is catalog evidence, not proven sales","Confirm any joining charge before proceeding"]},
-    {"id":"joinbrands","type":"ugc_service","priority":3,"account":"not_verified","access":"unverified","source":"https://joinbrands.com/creator/","rules_source":"https://help.joinbrands.com/en/articles/6273015-creators-do-s-and-don-ts","eligible_countries":["US","AU","DE","GB","CA"],"ingestion":"Opportunity research and owner-reviewed briefs only","restrictions":["AI-generated submissions prohibited","Human original filming required","Prefer content-only and shipped-product jobs","No product purchases, reimbursements, applications or contract acceptance automatically"]},
-    {"id":"insense","type":"ugc_service","priority":3,"account":"not_verified","access":"unverified","source":"https://insense.pro/for-creators","ingestion":"Opportunity research and owner-reviewed briefs only","restrictions":["Verify creator eligibility and portfolio requirements","Real content delivery is active work, not passive income","Verify AI permission, rights, revisions and payment before any job"]}
+    {
+      "id": "ventraip",
+      "type": "affiliate",
+      "priority": 1,
+      "account": "current_account_verification_required",
+      "access": "unverified",
+      "source": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+      "payout_source": "https://ventraip.com.au/affiliate-program/",
+      "ingestion": "Verify current account and exact link in VIPcontrol; no scraped or fabricated affiliate links",
+      "restrictions": [
+        "New customer only, annual hosting eligibility, 60-day hold, AUD $10 minimum",
+        "No self-referrals, spam, brand-keyword paid search or fabricated promotions",
+        "Organic campaigns require exact owner review and destination suitability; no endorsement of personal experience without proof"
+      ]
+    },
+    {
+      "id": "amazon",
+      "type": "affiliate",
+      "priority": 1,
+      "account": "owner_reports_existing",
+      "access": "unverified",
+      "source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "ingestion": "Authorised account data or approved product API/feed only; no Amazon scraping",
+      "restrictions": [
+        "Verify marketplace and registered social channels",
+        "Use authorised media and current price data",
+        "Preserve exact affiliate link"
+      ]
+    },
+    {
+      "id": "clickbank",
+      "type": "affiliate",
+      "priority": 1,
+      "account": "owner_reports_existing",
+      "access": "unverified",
+      "source": "https://support.clickbank.com/en/articles/10535345-clickbank-accounting-policy",
+      "ingestion": "Authorised marketplace export/API where available",
+      "restrictions": [
+        "Gravity is not a profitability metric",
+        "Check refund rates, initial payment eligibility, vendor restrictions and net EPC"
+      ]
+    },
+    {
+      "id": "digistore24",
+      "type": "affiliate",
+      "priority": 1,
+      "account": "not_verified",
+      "access": "unverified",
+      "source": "https://help.digistore24.com/hc/en-us/articles/23953752587153-Marketplace-for-Affiliates",
+      "ingestion": "Permitted marketplace research and authorised export; API availability not assumed",
+      "payout_source": "https://help.digistore24.com/hc/en-us/articles/23548523136529-Payout-Set-dates-and-thresholds",
+      "restrictions": [
+        "Verify vendor partnership before promotional use",
+        "Account/reseller payout thresholds, reserves and fees apply",
+        "Official help conflicts with marketing page; use account payout terms, never promise immediate payment"
+      ]
+    },
+    {
+      "id": "impact",
+      "type": "affiliate_and_ugc",
+      "priority": 2,
+      "account": "not_verified",
+      "access": "unverified",
+      "source": "https://impact.com/partners/affiliate-partners/",
+      "ingestion": "Authorised advertiser/product feed after acceptance",
+      "restrictions": [
+        "Network acceptance does not imply advertiser approval",
+        "Check each contract and traffic source",
+        "UGC deal may require real filming and usage rights"
+      ]
+    },
+    {
+      "id": "awin",
+      "type": "affiliate",
+      "priority": 2,
+      "account": "not_verified",
+      "access": "unverified",
+      "source": "https://help.awin.com/developers/docs/product-feed-publisher-guide-intro",
+      "ingestion": "Authorised Create-a-Feed / Publisher API after approval",
+      "restrictions": [
+        "Individual advertiser approvals and channel rules",
+        "Feed is catalog evidence, not proven sales",
+        "Confirm any joining charge before proceeding"
+      ]
+    },
+    {
+      "id": "joinbrands",
+      "type": "ugc_service",
+      "priority": 3,
+      "account": "not_verified",
+      "access": "unverified",
+      "source": "https://joinbrands.com/creator/",
+      "rules_source": "https://help.joinbrands.com/en/articles/6273015-creators-do-s-and-don-ts",
+      "eligible_countries": [
+        "US",
+        "AU",
+        "DE",
+        "GB",
+        "CA"
+      ],
+      "ingestion": "Opportunity research and owner-reviewed briefs only",
+      "restrictions": [
+        "AI-generated submissions prohibited",
+        "Human original filming required",
+        "Prefer content-only and shipped-product jobs",
+        "No product purchases, reimbursements, applications or contract acceptance automatically"
+      ]
+    },
+    {
+      "id": "insense",
+      "type": "ugc_service",
+      "priority": 3,
+      "account": "not_verified",
+      "access": "unverified",
+      "source": "https://insense.pro/for-creators",
+      "ingestion": "Opportunity research and owner-reviewed briefs only",
+      "restrictions": [
+        "Verify creator eligibility and portfolio requirements",
+        "Real content delivery is active work, not passive income",
+        "Verify AI permission, rights, revisions and payment before any job"
+      ]
+    }
   ]
 }
