@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "status": "review_drafts_only",
+  "audience": "Australian small-business owners setting up their first domain website and email",
+  "offers": [
+    {
+      "offer": {
+        "id": "ventraip-domain-checklist",
+        "network": "ventraip",
+        "name": "Registering your first business domain",
+        "keyword": "business domain name Australia",
+        "buyer_task": "business domain name Australia",
+        "audience": "Australian small-business owners setting up their first domain website and email",
+        "geography": "Australia",
+        "research_date": "2026-12-30",
+        "evidence_url": "https://ventraip.com.au/affiliate-program/",
+        "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "commission_currency": "AUD",
+        "refund_rate": null,
+        "payout_delay_days": 60,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+        "demand": {
+          "classification": "buyer-task hypothesis; no measured search demand",
+          "period": "public terms inspected 30 December Brisbane",
+          "keyword_volume": null,
+          "sales": null
+        },
+        "public_commission": {
+          "hosting": "A$100 eligible new annual hosting customer",
+          "domain": "20% eligible initial domain registration; premium domains excluded",
+          "email": "25% advertised eligible initial email hosting; confirm account terms"
+        },
+        "payout": {
+          "minimum_AUD": 10,
+          "hold_days": 60,
+          "method": "VentraIP Wallet; bank withdrawal process unverified"
+        },
+        "competitors": [
+          "Other Australian hosting/domain/email providers; no price comparison verified"
+        ],
+        "free_alternatives": [
+          "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+          "Existing free email account; not equivalent to domain email"
+        ],
+        "confidence": "medium for public program terms; low for demand and conversion",
+        "production_cost": "No paid inference or advertising",
+        "support_burden": "Provider handles service; audience support load unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    },
+    {
+      "offer": {
+        "id": "ventraip-hosting-checklist",
+        "network": "ventraip",
+        "name": "Before buying your first hosting plan",
+        "keyword": "small business web hosting Australia",
+        "buyer_task": "small business web hosting Australia",
+        "audience": "Australian small-business owners setting up their first domain website and email",
+        "geography": "Australia",
+        "research_date": "2026-12-30",
+        "evidence_url": "https://ventraip.com.au/affiliate-program/",
+        "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "commission_currency": "AUD",
+        "refund_rate": null,
+        "payout_delay_days": 60,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+        "demand": {
+          "classification": "buyer-task hypothesis; no measured search demand",
+          "period": "public terms inspected 30 December Brisbane",
+          "keyword_volume": null,
+          "sales": null
+        },
+        "public_commission": {
+          "hosting": "A$100 eligible new annual hosting customer",
+          "domain": "20% eligible initial domain registration; premium domains excluded",
+          "email": "25% advertised eligible initial email hosting; confirm account terms"
+        },
+        "payout": {
+          "minimum_AUD": 10,
+          "hold_days": 60,
+          "method": "VentraIP Wallet; bank withdrawal process unverified"
+        },
+        "competitors": [
+          "Other Australian hosting/domain/email providers; no price comparison verified"
+        ],
+        "free_alternatives": [
+          "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+          "Existing free email account; not equivalent to domain email"
+        ],
+        "confidence": "medium for public program terms; low for demand and conversion",
+        "production_cost": "No paid inference or advertising",
+        "support_burden": "Provider handles service; audience support load unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    },
+    {
+      "offer": {
+        "id": "ventraip-business-email",
+        "network": "ventraip",
+        "name": "Set up an email address using your domain",
+        "keyword": "business email with own domain Australia",
+        "buyer_task": "business email with own domain Australia",
+        "audience": "Australian small-business owners setting up their first domain website and email",
+        "geography": "Australia",
+        "research_date": "2026-12-30",
+        "evidence_url": "https://ventraip.com.au/affiliate-program/",
+        "terms_url": "https://ventraip.com.au/terms-policies-agreements/affiliate-program/",
+        "source_kind": "public_proxy",
+        "approved": false,
+        "affiliate_url": null,
+        "net_commission": null,
+        "commission_currency": "AUD",
+        "refund_rate": null,
+        "payout_delay_days": 60,
+        "restrictions_reviewed": false,
+        "editorial_copy": "Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+        "demand": {
+          "classification": "buyer-task hypothesis; no measured search demand",
+          "period": "public terms inspected 30 December Brisbane",
+          "keyword_volume": null,
+          "sales": null
+        },
+        "public_commission": {
+          "hosting": "A$100 eligible new annual hosting customer",
+          "domain": "20% eligible initial domain registration; premium domains excluded",
+          "email": "25% advertised eligible initial email hosting; confirm account terms"
+        },
+        "payout": {
+          "minimum_AUD": 10,
+          "hold_days": 60,
+          "method": "VentraIP Wallet; bank withdrawal process unverified"
+        },
+        "competitors": [
+          "Other Australian hosting/domain/email providers; no price comparison verified"
+        ],
+        "free_alternatives": [
+          "Social business profile or free hosted page where suitable; not equivalent to owning a domain",
+          "Existing free email account; not equivalent to domain email"
+        ],
+        "confidence": "medium for public program terms; low for demand and conversion",
+        "production_cost": "No paid inference or advertising",
+        "support_burden": "Provider handles service; audience support load unknown"
+      },
+      "eligible_for_review": false,
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "conversion_confidence": "unverified"
+    }
+  ],
+  "drafts": [
+    {
+      "campaign_id": "eac0f68616806fe232ad1a2fc6fcab0d5c35813b1487b777bcb1717e24cbf808",
+      "offer_id": "ventraip-domain-checklist",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Registering your first business domain",
+      "buyer_task": "business domain name Australia",
+      "source_url": "https://ventraip.com.au/affiliate-program/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "business domain name Australia",
+        "Check spelling, eligibility, renewal price and account ownership before registering a domain. A domain is an address; hosting and email may be separate purchases.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for Australian small-business owners setting up their first domain website and email: Registering your first business domain. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null,
+      "renderer_payload": {
+        "format": "portrait",
+        "headline": "Registering your first business domain",
+        "body": "Research option for Australian small-business owners setting up their first domain website and email. Check current terms and limitations.",
+        "footer": "Ad / affiliate link: I may earn a commission if you buy."
+      }
+    },
+    {
+      "campaign_id": "7bffea139868a0e735519cc2639466403873c1d4cd46db77eb7dfbda644daf41",
+      "offer_id": "ventraip-hosting-checklist",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Before buying your first hosting plan",
+      "buyer_task": "small business web hosting Australia",
+      "source_url": "https://ventraip.com.au/affiliate-program/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "small business web hosting Australia",
+        "Compare renewal costs, backups, support and the software you need. Check what is included before committing to an annual hosting plan.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for Australian small-business owners setting up their first domain website and email: Before buying your first hosting plan. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null,
+      "renderer_payload": {
+        "format": "portrait",
+        "headline": "Before buying your first hosting plan",
+        "body": "Research option for Australian small-business owners setting up their first domain website and email. Check current terms and limitations.",
+        "footer": "Ad / affiliate link: I may earn a commission if you buy."
+      }
+    },
+    {
+      "campaign_id": "5145afad80a858e93d736d511a187daa561610af2c757c3712f33d3761469b8b",
+      "offer_id": "ventraip-business-email",
+      "status": "research_draft_blocked",
+      "blockers": [
+        "Authenticated offer evidence unverified",
+        "Advertiser approval unverified",
+        "Exact authorised HTTPS affiliate link missing",
+        "Unverified net_commission",
+        "Unverified refund_rate",
+        "Channel restrictions unreviewed"
+      ],
+      "name": "Set up an email address using your domain",
+      "buyer_task": "business email with own domain Australia",
+      "source_url": "https://ventraip.com.au/affiliate-program/",
+      "posts": [
+        {
+          "platform": "pinterest",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "facebook",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+          "link": null,
+          "placement": "direct link only if permitted",
+          "publication_id": null
+        },
+        {
+          "platform": "instagram",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "youtube",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        },
+        {
+          "platform": "tiktok",
+          "status": "blocked",
+          "caption": "Ad / affiliate link: I may earn a commission if you buy. Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+          "link": null,
+          "placement": "verify profile or description link eligibility",
+          "publication_id": null
+        }
+      ],
+      "video_script": [
+        "business email with own domain Australia",
+        "Check mailbox storage, device access, setup support and renewal costs. Registering a domain does not automatically include a mailbox.",
+        "Check current price, inclusions and refund terms. Affiliate disclosure must stay visible."
+      ],
+      "affiliate_url": null,
+      "disclosure": "Ad / affiliate link: I may earn a commission if you buy.",
+      "caption": "Ad / affiliate link: I may earn a commission if you buy. Research option for Australian small-business owners setting up their first domain website and email: Set up an email address using your domain. Review the seller\u2019s current terms and suitability before buying.",
+      "ugc": {
+        "status": "brief_only",
+        "format": "original product walkthrough",
+        "instructions": [
+          "Use authorised product media or your own screen recording.",
+          "Show a real task and useful limitations.",
+          "Do not claim personal use or results without evidence.",
+          "Keep disclosure visible; review advertiser channel restrictions."
+        ],
+        "missing": [
+          "authorised media",
+          "verified product experience",
+          "creator/account suitability"
+        ]
+      },
+      "publication": null,
+      "conversions": null,
+      "income_received": null,
+      "renderer_payload": {
+        "format": "portrait",
+        "headline": "Set up an email address using your domain",
+        "body": "Research option for Australian small-business owners setting up their first domain website and email. Check current terms and limitations.",
+        "footer": "Ad / affiliate link: I may earn a commission if you buy."
+      }
+    }
+  ],
+  "ranking_policy": "Eligibility first; grouped by currency, actual conversion evidence, shortest payout delay, then net commission. No predicted earnings."
+}
