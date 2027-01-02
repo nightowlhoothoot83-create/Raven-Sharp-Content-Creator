@@ -87,3 +87,7 @@ jobs:
         assert Path(ffmpeg).exists(), ffmpeg
         print("Renderer and FFmpeg smoke tests passed")
         PY
+
+    - name: Verify book handoff and slideshow timing
+      working-directory: backend
+      run: python -m unittest -v test_book_slideshow
